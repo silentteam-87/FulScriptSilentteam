@@ -1,0 +1,12 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local function fakeAdminBan()
+    local adminName = "SYSTEM"
+    local reason = "Exploiting / Suspicious Activity"
+
+    player:Kick("BANNED BY SILENT EXPLOITS"..adminName.."\nReason: "..reason.."\nAppeal: https://discord.gg/6xDg2Hm72")
+end
+
+-- trigger (auto jalan)
+fakeAdminBan()
